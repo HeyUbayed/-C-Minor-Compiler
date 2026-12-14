@@ -1,0 +1,9 @@
+#!/usr/bin/env sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+BIN="$ROOT/compiler/build/cminorcc"
+if [ ! -x "$BIN" ]; then
+  echo "cminorcc: compiler is not built; run 'make' in the project root first" >&2
+  exit 1
+fi
+exec "$BIN" "$@"

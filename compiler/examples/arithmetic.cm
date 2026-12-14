@@ -1,0 +1,7 @@
+int main(void) {
+    int a = 19;
+    int b = 23;
+    int total = a + b;
+    if (total != 42) return 1;
+    return 0;
+}

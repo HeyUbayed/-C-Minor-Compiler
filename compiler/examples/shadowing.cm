@@ -1,0 +1,9 @@
+int main(void) {
+    int value = 3;
+    {
+        int value = 9;
+        if (value != 9) return 1;
+    }
+    if (value != 3) return 1;
+    return 0;
+}
