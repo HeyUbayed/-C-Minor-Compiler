@@ -1,0 +1,3 @@
+-rwxr-xr-x 1 root oai_shared  16K Nov 21 14:33 evidence/supplemental-clang17/loop-function
+-rw-r--r-- 1 root oai_shared 1.5K Nov 21 14:33 evidence/supplemental-clang17/loop-function.o
+-rw-r--r-- 1 root oai_shared 2.9K Nov 21 14:33 evidence/supplemental-clang17/loop-function.s

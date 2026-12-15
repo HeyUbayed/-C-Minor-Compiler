@@ -1,0 +1,2 @@
+Supplemental backend test: Clang 17.0.0 IR consumer, GNU as 2.44, GCC 14.2.0. NOT real llc.
+The temporary llc-argument shim called /usr/local/swift/usr/bin/clang -x ir -S -O0 -target x86_64-pc-linux-gnu. It did not invoke llc. These 17/17 runtime results are supplemental LLVM IR/lowering and GNU toolchain smoke evidence only, not the SRS-approved native backend acceptance.

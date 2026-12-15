@@ -1,0 +1,1 @@
+BACKEND_ERROR error [BACKEND_ERROR] compiler/examples/loop-function.cm:1:1: external tool llc failed; command: 'llc' '-O0' '-mtriple=x86_64-pc-linux-gnu' '-filetype=asm' '/tmp/tmp.eCgsez7Sy3.tmp.10213.ll' '-o' '/tmp/tmp.eCgsez7Sy3.tmp.10213.s'; exit status: 127

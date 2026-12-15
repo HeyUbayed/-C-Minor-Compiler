@@ -1,0 +1,5 @@
+make -C compiler all
+make[1]: Entering directory '/mnt/data/verify_final/C-Minor-Compiler/compiler'
+mkdir -p build
+g++ -std=c++17 -O2 -Wall -Wextra -pedantic src/cminorcc.cpp -o build/cminorcc
+make[1]: Leaving directory '/mnt/data/verify_final/C-Minor-Compiler/compiler'

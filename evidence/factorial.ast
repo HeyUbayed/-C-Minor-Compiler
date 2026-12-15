@@ -1,0 +1,32 @@
+Program
+  Function int fact prototype @1:1-1:17
+    Parameter int n [symbol=-1]
+  Function int main definition @2:1-6:2
+    block @2:16-6:2
+      decl result [symbol=2] @3:5-3:26
+        call fact [function=0] [type=int, lvalue=no] @3:18-3:25
+          num 5 [type=int, lvalue=no] @3:23-3:24
+      if @4:5-4:33
+        binary '!=' [type=int, lvalue=no] @4:9-4:22
+          id result [symbol=2] [type=int, lvalue=yes] @4:9-4:15
+          num 120 [type=int, lvalue=no] @4:19-4:22
+        return @4:24-4:33
+          num 1 [type=int, lvalue=no] @4:31-4:32
+      return @5:5-5:14
+        num 0 [type=int, lvalue=no] @5:12-5:13
+  Function int fact definition @7:1-10:2
+    Parameter int n [symbol=3]
+    block @7:17-10:2
+      if @8:5-8:26
+        binary '<=' [type=int, lvalue=no] @8:9-8:15
+          id n [symbol=3] [type=int, lvalue=yes] @8:9-8:10
+          num 1 [type=int, lvalue=no] @8:14-8:15
+        return @8:17-8:26
+          num 1 [type=int, lvalue=no] @8:24-8:25
+      return @9:5-9:28
+        binary '*' [type=int, lvalue=no] @9:12-9:27
+          id n [symbol=3] [type=int, lvalue=yes] @9:12-9:13
+          call fact [function=0] [type=int, lvalue=no] @9:16-9:27
+            binary '-' [type=int, lvalue=no] @9:21-9:26
+              id n [symbol=3] [type=int, lvalue=yes] @9:21-9:22
+              num 1 [type=int, lvalue=no] @9:25-9:26

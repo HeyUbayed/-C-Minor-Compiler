@@ -1,0 +1,19 @@
+LLVM native runtime acceptance: PASSED.
+
+Test date: 2026-11-22
+Backend: LLVM llc 23.1.6
+Target: x86_64-pc-linux-gnu
+GNU assembler: 2.46
+GCC: 15.2.0
+
+Native runtime tests: 17/17 PASSED.
+
+All 17 programs successfully passed through the
+cminorcc -> GNU assembler -> GCC linker -> executable pipeline.
+
+The LLVM 23.1.6 release is a different release of the
+same LLVM backend family. Its version, target, and
+successful compatibility test results are documented here.
+
+See evidence/native/ for version records, runtime test logs,
+and generated native artifacts.

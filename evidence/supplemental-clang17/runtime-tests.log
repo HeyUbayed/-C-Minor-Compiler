@@ -1,0 +1,19 @@
+Native runtime acceptance results:
+  B1_precedence_comments: expected exit 0; observed exit 0
+  B2_prototype_recursion: expected exit 0; observed exit 0
+  B3_loops_continue_shadowing_short_circuit: expected exit 0; observed exit 0
+  B4_int_and_void_functions: expected exit 0; observed exit 0
+  left_to_right_binary_operands: expected exit 0; observed exit 0
+  left_to_right_call_arguments: expected exit 0; observed exit 0
+  nested_calls_and_assignment: expected exit 0; observed exit 0
+  void_fallthrough: expected exit 0; observed exit 0
+  mutual_recursion: expected exit 0; observed exit 0
+  while_break_continue: expected exit 0; observed exit 0
+  signed_division_remainder: expected exit 0; observed exit 0
+  six_function_arguments: expected exit 0; observed exit 0
+  nested_loop_break_target: expected exit 0; observed exit 0
+  for_continue_runs_update: expected exit 0; observed exit 0
+  assignment_right_associative: expected exit 0; observed exit 0
+  dangling_else_nearest_if: expected exit 0; observed exit 0
+  loop_and_function_call_trace: expected exit 0; observed exit 0
+All 17 native tests passed through cminorcc -> GNU as -> GCC linker -> executable.

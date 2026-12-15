@@ -1,0 +1,6 @@
+make -C compiler all
+make[1]: Entering directory '/mnt/data/verify_final/C-Minor-Compiler/compiler'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/mnt/data/verify_final/C-Minor-Compiler/compiler'
+python3 -m api.test_api
+API adapter smoke tests passed.

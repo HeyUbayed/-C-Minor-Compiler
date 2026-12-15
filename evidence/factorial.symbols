@@ -1,0 +1,14 @@
+ID	KIND	NAME	SCOPE	LOCATION	SIGNATURE	DEFINED
+0	function	fact	file	compiler/examples/factorial.cm:1:1	int(int)	yes
+1	function	main	file	compiler/examples/factorial.cm:2:1	int()	yes
+2	variable	result	function-parameters#0	compiler/examples/factorial.cm:3:5	int	-
+3	parameter	n	function-parameters#1	compiler/examples/factorial.cm:7:14	int	-
+
+RESOLVED USES
+NAME	SYMBOL_ID	LOCATION
+fact	0	compiler/examples/factorial.cm:3:18
+result	2	compiler/examples/factorial.cm:4:9
+n	3	compiler/examples/factorial.cm:8:9
+n	3	compiler/examples/factorial.cm:9:12
+n	3	compiler/examples/factorial.cm:9:21
+fact	0	compiler/examples/factorial.cm:9:16

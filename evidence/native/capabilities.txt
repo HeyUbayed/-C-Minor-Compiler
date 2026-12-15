@@ -1,0 +1,12 @@
+Language: C Minor 1.0
+Target: Linux x86-64, System V AMD64 ABI, ELF
+Backend family: LLVM (student IR lowering implemented)
+Backend executable: llc
+Installed backend version: Ubuntu LLVM version 23.1.6
+Accepted source: exactly one self-contained .cm or .c file
+Types: signed 32-bit int; void return; 0..6 int parameters
+Features: prototypes/definitions, forward declarations, recursion, locals, nested scopes, if/else, while, for, break, continue, return, arithmetic, comparisons, logical short circuit, assignment
+Excluded: preprocessing, globals, pointers, arrays, structs, strings, chars, floating point, external calls, variadics, ++/--, compound assignment, comma operator
+Limits: 32 KiB, 4000 tokens, 32 functions, 6 parameters, 64 locals/block, 16 block/expression nesting levels, 2048 characters/line
+Preprocessing: disabled; directives and line splicing rejected
+Optional extensions: none

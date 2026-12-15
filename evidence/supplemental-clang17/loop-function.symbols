@@ -1,0 +1,21 @@
+ID	KIND	NAME	SCOPE	LOCATION	SIGNATURE	DEFINED
+0	function	increment	file	compiler/examples/loop-function.cm:1:1	int(int)	yes
+1	function	main	file	compiler/examples/loop-function.cm:5:1	int()	yes
+2	parameter	value	function-parameters#0	compiler/examples/loop-function.cm:1:19	int	-
+3	variable	current	function-parameters#1	compiler/examples/loop-function.cm:6:5	int	-
+4	variable	total	function-parameters#1	compiler/examples/loop-function.cm:7:5	int	-
+5	variable	i	for#2	compiler/examples/loop-function.cm:8:10	int	-
+
+RESOLVED USES
+NAME	SYMBOL_ID	LOCATION
+value	2	compiler/examples/loop-function.cm:2:12
+i	5	compiler/examples/loop-function.cm:8:21
+i	5	compiler/examples/loop-function.cm:8:28
+i	5	compiler/examples/loop-function.cm:8:32
+current	3	compiler/examples/loop-function.cm:9:9
+current	3	compiler/examples/loop-function.cm:9:29
+increment	0	compiler/examples/loop-function.cm:9:19
+total	4	compiler/examples/loop-function.cm:10:9
+total	4	compiler/examples/loop-function.cm:10:17
+current	3	compiler/examples/loop-function.cm:10:25
+total	4	compiler/examples/loop-function.cm:12:9

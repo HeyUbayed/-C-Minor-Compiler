@@ -1,0 +1,1 @@
+CONTROL_FLOW_ERROR error [CONTROL_FLOW_ERROR] evidence/stage4-break-outside-loop.cm:2:5: break used outside a loop

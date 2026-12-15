@@ -1,0 +1,45 @@
+Program
+  Function int increment definition @1:1-3:2
+    Parameter int value [symbol=2]
+    block @1:26-3:2
+      return @2:5-2:22
+        binary '+' [type=int, lvalue=no] @2:12-2:21
+          id value [symbol=2] [type=int, lvalue=yes] @2:12-2:17
+          num 1 [type=int, lvalue=no] @2:20-2:21
+  Function int main definition @5:1-14:2
+    block @5:16-14:2
+      decl current [symbol=3] @6:5-6:21
+        num 0 [type=int, lvalue=no] @6:19-6:20
+      decl total [symbol=4] @7:5-7:19
+        num 0 [type=int, lvalue=no] @7:17-7:18
+      for @8:5-11:6
+        binary '<' [type=int, lvalue=no] @8:21-8:26
+          id i [symbol=5] [type=int, lvalue=yes] @8:21-8:22
+          num 3 [type=int, lvalue=no] @8:25-8:26
+        assign [type=int, lvalue=no] @8:28-8:37
+          id i [symbol=5] [type=int, lvalue=yes] @8:28-8:29
+          binary '+' [type=int, lvalue=no] @8:32-8:37
+            id i [symbol=5] [type=int, lvalue=yes] @8:32-8:33
+            num 1 [type=int, lvalue=no] @8:36-8:37
+        decl i [symbol=5] @8:10-8:20
+          num 0 [type=int, lvalue=no] @8:18-8:19
+        block @8:39-11:6
+          expr @9:9-9:38
+            assign [type=int, lvalue=no] @9:9-9:37
+              id current [symbol=3] [type=int, lvalue=yes] @9:9-9:16
+              call increment [function=0] [type=int, lvalue=no] @9:19-9:37
+                id current [symbol=3] [type=int, lvalue=yes] @9:29-9:36
+          expr @10:9-10:33
+            assign [type=int, lvalue=no] @10:9-10:32
+              id total [symbol=4] [type=int, lvalue=yes] @10:9-10:14
+              binary '+' [type=int, lvalue=no] @10:17-10:32
+                id total [symbol=4] [type=int, lvalue=yes] @10:17-10:22
+                id current [symbol=3] [type=int, lvalue=yes] @10:25-10:32
+      if @12:5-12:30
+        binary '!=' [type=int, lvalue=no] @12:9-12:19
+          id total [symbol=4] [type=int, lvalue=yes] @12:9-12:14
+          num 6 [type=int, lvalue=no] @12:18-12:19
+        return @12:21-12:30
+          num 1 [type=int, lvalue=no] @12:28-12:29
+      return @13:5-13:14
+        num 0 [type=int, lvalue=no] @13:12-13:13

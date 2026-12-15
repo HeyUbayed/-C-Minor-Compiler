@@ -1,0 +1,30 @@
+make -C compiler all
+make[1]: Entering directory '/mnt/data/verify_final/C-Minor-Compiler/compiler'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/mnt/data/verify_final/C-Minor-Compiler/compiler'
+make -C compiler runtime-test
+make[1]: Entering directory '/mnt/data/verify_final/C-Minor-Compiler/compiler'
+python3 tests/run_runtime_tests.py
+Source validation results:
+  B1_precedence_comments: expected --check exit 0; observed source validation passed
+  B2_prototype_recursion: expected --check exit 0; observed source validation passed
+  B3_loops_continue_shadowing_short_circuit: expected --check exit 0; observed source validation passed
+  B4_int_and_void_functions: expected --check exit 0; observed source validation passed
+  left_to_right_binary_operands: expected --check exit 0; observed source validation passed
+  left_to_right_call_arguments: expected --check exit 0; observed source validation passed
+  nested_calls_and_assignment: expected --check exit 0; observed source validation passed
+  void_fallthrough: expected --check exit 0; observed source validation passed
+  mutual_recursion: expected --check exit 0; observed source validation passed
+  while_break_continue: expected --check exit 0; observed source validation passed
+  signed_division_remainder: expected --check exit 0; observed source validation passed
+  six_function_arguments: expected --check exit 0; observed source validation passed
+  nested_loop_break_target: expected --check exit 0; observed source validation passed
+  for_continue_runs_update: expected --check exit 0; observed source validation passed
+  assignment_right_associative: expected --check exit 0; observed source validation passed
+  dangling_else_nearest_if: expected --check exit 0; observed source validation passed
+  loop_and_function_call_trace: expected --check exit 0; observed source validation passed
+All 17 runtime-case sources passed --check.
+SKIP: native execution requires missing tools: llc
+make[1]: *** [Makefile:21: runtime-test] Error 77
+make[1]: Leaving directory '/mnt/data/verify_final/C-Minor-Compiler/compiler'
+make: *** [Makefile:8: runtime-test] Error 2

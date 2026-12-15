@@ -1,0 +1,3 @@
+-rwxrwxrwx 1 ahmad_tamim ahmad_tamim  16K Nov 22 01:44 /mnt/c/Users/ahmad/Downloads/C-Minor-Compiler-final/C-Minor-Compiler/evidence/native/loop-function
+-rwxrwxrwx 1 ahmad_tamim ahmad_tamim 1.5K Nov 22 01:44 /mnt/c/Users/ahmad/Downloads/C-Minor-Compiler-final/C-Minor-Compiler/evidence/native/loop-function.o
+-rwxrwxrwx 1 ahmad_tamim ahmad_tamim 2.9K Nov 22 01:44 /mnt/c/Users/ahmad/Downloads/C-Minor-Compiler-final/C-Minor-Compiler/evidence/native/loop-function.s

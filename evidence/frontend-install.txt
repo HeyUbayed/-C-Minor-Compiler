@@ -1,0 +1,2 @@
+npm install --ignore-scripts exceeded the 120-second environment timeout; frontend dependencies were not installed.
+Global tsc --noEmit was attempted; unresolved React/Monaco/Router package declarations prevented a valid frontend typecheck.
